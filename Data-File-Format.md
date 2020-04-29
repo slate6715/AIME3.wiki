@@ -143,7 +143,9 @@ Alias=(node, optional)
 <tr><td>Flag</td>
 <td><ul>
 <li> NoLookup - the parser will not attempt to resolve a target, leaving it up to the function or script.</li>
-</ul>
+</ul></td></tr>
+<tr><td>Alias</td>
+<td> A set of aliases that can be used in place of the primary action. Alias can be used to prioritize this action when users abbreviate. For instance, you may want "l" to be an alias for "look" instead of "lick", even though "lick" is first alphabetically.</td>
 </table>
 
 
