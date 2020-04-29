@@ -65,14 +65,14 @@ ID=(attribute, string, mandatory - e.g. "start@thevoid")
 As part of the Root node (in addition to the Entity elements):
 <blockquote>
 <pre>
-Title=(attribute, string, mandatory - e.g. "The Void")
+Title=(attribute, string, mandatory - e.g. "The Void")<br>
 Exit=(node, optional)
    Name=(attribute, string, mandatory - e.g. "east")
    Location=(attribute, string, mandatory - e.g. "start@light")
    Flag=(node, optional)
-      Name=(attribute, string, mandatory - e.g. "Hidden")
+      Name=(attribute, string, mandatory - e.g. "Hidden")<br>
 Flag=(node, optional)
-   Name=(attribute, string, mandatory - e.g. "Outdoors" for the flag marking a location as outdoors)
+   Name=(attribute, string, mandatory - e.g. "Outdoors" for the flag marking a location as outdoors)<br>
 Desc=(node, string, multi-line, mandatory)
 </pre>
 </blockquote>
