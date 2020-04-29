@@ -20,8 +20,8 @@ This exit node has two attributes, name and location. The name is how the user w
 
 <blockquote>
 &lt;Exit name="west" location="start@thevoid"&gt;<br>
-&lt;Flag name="Hidden"&gt;<br>
-&lt;Flag name="Special"&gt;<br>
+&lt;Flag name="Hidden" /&gt;<br>
+&lt;Flag name="Special" /&gt;<br>
 &lt;/Exit&gt;<br>
 </blockquote>
 
