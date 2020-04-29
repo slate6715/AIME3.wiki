@@ -7,7 +7,7 @@ Data files, which includes zone, action and player files, follow XML format, tho
 <blockquote>
 &lt;Desc&gt;<br>
 This is the location's description. It can be multiple lines and must be terminated with a:  <br>
-&lt;/Desc&gt;<br>;
+&lt;/Desc&gt;<br>
 </blockquote>
 
 An attribute is a part of a node and each node can have multiple attributes. The following defines an exit in a location:
