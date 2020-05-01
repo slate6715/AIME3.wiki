@@ -2,4 +2,4 @@ All game elements are defined by hierarchical classes using Object-Oriented Prog
 
 The mud hierarchy is defined by the following diagram:
 
-![](https://drive.google.com/file/d/1OcT25_g5tGcbD76oUWIl6Wkas0cMKDw9/view?usp=sharing)
+<img src="https://drive.google.com/thumbnail?id=1OcT25_g5tGcbD76oUWIl6Wkas0cMKDw9">
