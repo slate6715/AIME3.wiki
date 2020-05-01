@@ -96,6 +96,22 @@ Flag=(node, optional)
 </ul>
 </table>
 
+## Static
+A static is usually just something in a room that can be examined but not carried. It can have specials attached to it.
+
+As part of the Root node (in addition to the Entity elements):
+<blockquote>
+<pre>
+Desc=(attribute, string, multiline, mandatory - e.g. "The crack in the floor runs across the room in a jagged pattern.")<br>
+Flag=(node, optional)
+   Name=(attribute, string, mandatory - e.g. "" TBD)<br>
+</pre>
+</blockquote>
+
+<table>
+<tr><td>Desc</td>
+<td>The text that will appear when a user examines this static, or similarly for a child class.</td></tr>
+
 # Action Files
 
 All commands that can be executed on the MUD are defined in the <i>actiondir</i> directory as Action objects. This directory is typically set to <i>data/actions</i>. The MUD reads every .xml file in that directory and loads information for all Actions in the mud into a database. Action, as with all mud objects, are a child class of the Entity class. Each action should be part of the "actions" zone, so "look" would have the ID of "actions@look".
